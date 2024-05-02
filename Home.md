@@ -7,3 +7,4 @@
 # Documentation 
 
 * [Email Providers Dependencies](https://github.com/onebeyond/onebeyond-studio-email-providers/wiki/Email-Providers-Dependencies)
+* [Things to know](https://github.com/onebeyond/onebeyond-studio-email-providers/wiki/Things-to-know)
